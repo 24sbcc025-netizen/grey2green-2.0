@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Grey to Green Water Solutions</title>
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+padding:0;
+background:#f4f9f4;
+}
+
+header{
+background:#2e8b57;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#1f5f3f;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+section{
+padding:40px;
+}
+
+.hero{
+background:#dff5e1;
+text-align:center;
+padding:60px;
+}
+
+.services{
+display:flex;
+justify-content:space-around;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+width:30%;
+}
+
+footer{
+background:#2e8b57;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+button{
+background:#2e8b57;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Grey to Green</h1>
+<p>Turning Wastewater into Sustainable Water</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+<h2>Welcome to Grey to Green</h2>
+<p>We convert greywater into reusable water for a greener future.</p>
+<button>Learn More</button>
+</section>
+
+<section id="about">
+<h2>About Us</h2>
+<p>
+Grey to Green is a sustainable startup focused on recycling greywater
+from homes, apartments, and industries. Our systems reduce water waste
+and promote environmental sustainability.
+</p>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Greywater Treatment</h3>
+<p>Advanced filtration systems to clean and recycle household greywater.</p>
+</div>
+
+<div class="card">
+<h3>Smart Monitoring</h3>
+<p>IoT based sensors to monitor water quality and usage.</p>
+</div>
+
+<div class="card">
+<h3>Installation & Maintenance</h3>
+<p>Complete setup and support for homes, apartments and businesses.</p>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p>Email: greentogreen@email.com</p>
+<p>Phone: +91 9876543210</p>
+</section>
+
+<footer>
+<p>© 2026 Grey to Green Water Solutions</p>
+</footer>
+
+</body>
+</html>
